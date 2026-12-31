@@ -1,7 +1,18 @@
 import { expect, test } from "@playwright/test"
 
-const title = "نگاهی نزدیک‌تر به محصولات دیجیتال"
-const banking = "سامانه بانکداری ابری"
+const title = "از ایده تا محصول دیجیتال"
+const banking = "پلتفرم‌های اختصاصی"
+const categories = [
+  banking,
+  "پنل‌های مدیریتی و CRM",
+  "فروشگاه‌های اینترنتی",
+  "هوش مصنوعی",
+  "اپلیکیشن موبایل",
+  "اتوماسیون فرایندها",
+  "نرم‌افزارهای SaaS",
+  "وب‌سایت‌های شرکتی",
+  "طراحی UI/UX و برندینگ",
+]
 
 test("displays the concept gallery below the brands at the current viewport", async ({
   page,
@@ -16,12 +27,15 @@ test("displays the concept gallery below the brands at the current viewport", as
   )
 
   const cards = gallery.getByRole("button").filter({ hasText: "طرح مفهومی" })
-  await expect(cards.nth(5)).toBeAttached()
+  await expect(cards).toHaveCount(9)
   await expect(cards.first()).toHaveAccessibleName(new RegExp(banking))
-  for (const card of await cards.all()) {
+  for (const category of categories) {
+    const card = gallery.getByRole("button", {
+      name: `${category}، طرح مفهومی`,
+    })
     await card.scrollIntoViewIfNeeded()
-    await expect(card.getByText("طرح مفهومی")).toBeVisible()
-    await expect(card).toHaveAttribute("aria-label", /\S/)
+    await expect(card).toBeVisible()
+    await expect(card.getByText(category, { exact: true })).toBeVisible()
   }
   const images = gallery.locator("img")
   await expect(images.first()).toBeAttached()
@@ -59,6 +73,12 @@ test("opens the selected concept and returns keyboard focus on Escape", async ({
   await trigger.scrollIntoViewIfNeeded()
   await trigger.press("Enter")
   const dialog = page.getByRole("dialog")
+  await expect(dialog.getByRole("img", { name: banking })).toBeVisible()
+  for (const category of categories.slice(1)) {
+    await page.keyboard.press("ArrowLeft")
+    await expect(dialog.getByRole("img", { name: category })).toBeVisible()
+  }
+  await page.keyboard.press("ArrowLeft")
   await expect(dialog.getByRole("img", { name: banking })).toBeVisible()
   await page.keyboard.press("Escape")
   await expect(dialog).toBeHidden()

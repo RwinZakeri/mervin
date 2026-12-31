@@ -155,10 +155,9 @@ function useTour(stopped: boolean) {
 
 type WallProps = {
   suspended: boolean
-  onPreview: (id: PortfolioProject) => void
 }
 
-export function PortfolioWall({ suspended, onPreview }: WallProps) {
+export function PortfolioWall({ suspended }: WallProps) {
   const [paused, setPaused] = useState(true)
   useEffect(() => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)")
@@ -186,7 +185,7 @@ export function PortfolioWall({ suspended, onPreview }: WallProps) {
               style={{ transform: `translateX(${position(i, tracks.length)})` }}
             >
               {items.map((id, j) => {
-                const { title, caption, image } = portfolioImage(id)
+                const { title, caption, image, url } = portfolioImage(id)
                 return (
                   <div
                     key={j}
@@ -205,10 +204,13 @@ export function PortfolioWall({ suspended, onPreview }: WallProps) {
                         className={`relative h-full w-full ${styles.frame}`}
                       >
                         <CardItem
-                          as="div"
+                          as="a"
+                          href={url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`مشاهدهٔ وب‌سایت ${title} (در زبانهٔ جدید)`}
                           translateZ={6}
-                          className={`block h-full w-full cursor-pointer ${styles.preview}`}
-                          onClick={() => onPreview(id)}
+                          className={`block h-full w-full ${styles.preview}`}
                         >
                           <div className={styles.page} data-page="">
                             <Image

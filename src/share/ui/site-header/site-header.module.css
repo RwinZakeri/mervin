@@ -1,0 +1,192 @@
+.site {
+  position: relative;
+  --paper: #000;
+  --ink: #fafafa;
+  --subtle: #aaaab0;
+  --surface: #19191b;
+  --edge: #303034;
+  --control: #242426;
+}
+.site[data-light="true"] {
+  --paper: #fff;
+  --ink: #101010;
+  --subtle: #56565b;
+  --surface: #f4f4f6;
+  --edge: #dddddf;
+  --control: #ededf0;
+}
+.header :is(a, button) {
+  cursor: pointer;
+}
+.header :is(a, button):focus-visible {
+  outline: 3px solid #649bff;
+  outline-offset: 3px;
+}
+.header {
+  display: flex;
+  font-size: clamp(14px, 1vw, 20px);
+  align-items: center;
+  padding: 0 2vw;
+  min-height: clamp(72px, 5vw, 98px);
+  z-index: 2;
+  gap: 2.8em;
+  background: var(--paper);
+  color: var(--ink);
+}
+.header[data-overlay="true"] {
+  position: absolute;
+  inset: 0 0 auto;
+  background: linear-gradient(var(--paper) 10%, transparent);
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font:
+    900 1.32em Arial,
+    sans-serif;
+  letter-spacing: -0.035em;
+}
+.brand svg {
+  width: 1.6em;
+  height: 1.6em;
+  padding: 0.2em;
+  border-radius: 0.32em;
+  background: var(--control);
+}
+.nav,
+.tools {
+  display: flex;
+  align-items: center;
+  color: var(--subtle);
+}
+.headerActions {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav {
+  gap: 2.6em;
+  font-weight: 550;
+}
+.nav > *,
+.tools button {
+  transition:
+    color 0.2s,
+    background-color 0.2s;
+}
+.nav > *:hover,
+.tools button:hover {
+  color: var(--ink);
+}
+.tools {
+  gap: 3px;
+  background: var(--surface);
+  padding: 3px;
+  border-radius: 10px;
+  position: relative;
+}
+.tools::after {
+  content: "";
+  position: absolute;
+  right: -1.35em;
+  height: 55%;
+  width: 1px;
+  background: var(--edge);
+}
+.tools button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background: var(--control);
+  padding: 0 0.6em;
+  height: 2.25em;
+  min-width: 2.25em;
+  font-size: 0.93em;
+  gap: 0.4em;
+}
+.tools button + button {
+  width: 8.8em;
+  justify-content: flex-start;
+}
+.menu {
+  display: none;
+}
+.header .primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.85em;
+  padding: 0 1.25em;
+  border: 1px solid #3875ff;
+  border-radius: 0.66em;
+  background: linear-gradient(180deg, #4f88ff, #1958ef);
+  color: white;
+  font-size: 1em;
+  font-weight: 650;
+  box-shadow:
+    inset 0 1px 1px #ffffff54,
+    inset 0 -1px 2px #02248e,
+    0 5px 20px #1347f51a;
+}
+.header .primary:hover {
+  filter: brightness(1.1);
+}
+@media (max-width: 1299px) {
+  .header {
+    gap: 2em;
+  }
+  .nav {
+    gap: 1.8em;
+  }
+  .tools::after {
+    right: -1em;
+  }
+}
+@media (max-width: 960px) {
+  .header {
+    min-height: 64px;
+    gap: 12px;
+    padding: 8px 5vw;
+  }
+  .menu {
+    display: block;
+  }
+  .nav,
+  .tools button span,
+  .tools::after {
+    display: none;
+  }
+  .tools {
+    gap: 0;
+    background: transparent;
+    padding: 0;
+  }
+  .tools button,
+  .tools button + button {
+    background: transparent;
+    width: 36px;
+    height: 40px;
+    justify-content: center;
+  }
+  .header .primary {
+    font-size: 13px;
+    padding-inline: 1em;
+  }
+  .headerActions {
+    flex: 1;
+  }
+  .brand {
+    font-size: 18px;
+  }
+}
+@media (max-width: 480px) {
+  .header {
+    gap: 6px;
+  }
+  .header .primary {
+    display: none;
+  }
+}

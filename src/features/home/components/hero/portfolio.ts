@@ -1,24 +1,64 @@
 type PortfolioEntry = {
   title: string
+  url: string
   height: number
   caption?: string
   panelHeight?: number
 }
 
 export const portfolio = {
-  vidans: { title: "ویدانس", height: 3755, panelHeight: 541 },
-  limoome: { title: "لیمومی", height: 1334, caption: "داشبورد لیمومی" },
-  hamyan: { title: "همیان", height: 3638 },
-  farmeto: { title: "فارمتو", height: 3639 },
-  ayandehsaz: { title: "هوش مصنوعی آینده‌ساز", height: 1616 },
-  kayhanex: { title: "صرافی کیهان", height: 553, caption: "بخشی از صفحه" },
-  cando: { title: "مرکز نوآوری کندو", height: 5819 },
-  khanahouse: { title: "خانه اندیشه‌ورزان", height: 3394 },
-  deltadoors: { title: "دلتا دورز", height: 4449 },
-  cheleabrisham: { title: "چله ابریشم", height: 4589 },
-  mehratra: { title: "مهرآترا", height: 4144 },
-  betasa: { title: "بتاسا", height: 2466 },
-  tajhiztalarsaman: { title: "تجهیز تالار سامان", height: 1780 },
+  vidans: {
+    title: "ویدانس",
+    url: "https://vidans.com/",
+    height: 3755,
+    panelHeight: 541,
+  },
+  limoome: {
+    title: "لیمومی",
+    url: "https://limoome.darkube.ir/",
+    height: 1334,
+    caption: "داشبورد لیمومی",
+  },
+  hamyan: { title: "همیان", url: "https://hamyanapp.com/", height: 3638 },
+  farmeto: { title: "فارمتو", url: "https://farmeto.isnode.ir/", height: 3639 },
+  ayandehsaz: {
+    title: "هوش مصنوعی آینده‌ساز",
+    url: "https://aiayandehsaz.org/",
+    height: 1616,
+  },
+  kayhanex: {
+    title: "صرافی کیهان",
+    url: "https://kayhanex.com/",
+    height: 553,
+    caption: "بخشی از صفحه",
+  },
+  cando: {
+    title: "مرکز نوآوری کندو",
+    url: "https://cando-inno.com/",
+    height: 5819,
+  },
+  khanahouse: {
+    title: "خانه اندیشه‌ورزان",
+    url: "https://khanahouse.ir/",
+    height: 3394,
+  },
+  deltadoors: {
+    title: "دلتا دورز",
+    url: "https://deltadoors.com.au/",
+    height: 4449,
+  },
+  cheleabrisham: {
+    title: "چله ابریشم",
+    url: "https://cheleabrisham.com/",
+    height: 4589,
+  },
+  mehratra: { title: "مهرآترا", url: "https://mehratra.com/", height: 4144 },
+  betasa: { title: "بتاسا", url: "https://betasa.ir/", height: 2466 },
+  tajhiztalarsaman: {
+    title: "تجهیز تالار سامان",
+    url: "https://tajhiztalarsaman.com/",
+    height: 1780,
+  },
 } satisfies Record<string, PortfolioEntry>
 
 export type PortfolioProject = keyof typeof portfolio
@@ -29,9 +69,11 @@ export function isPortfolioProject(id: string): id is PortfolioProject {
 }
 
 export function portfolioImage(id: PortfolioProject) {
-  const { title, height, caption, panelHeight }: PortfolioEntry = portfolio[id]
+  const { title, url, height, caption, panelHeight }: PortfolioEntry =
+    portfolio[id]
   return {
     title,
+    url,
     caption: caption ?? "نمونه‌کار",
     image: { src: `/images/portfolio/${id}.webp`, width: 1000, height },
     panelImage: panelHeight

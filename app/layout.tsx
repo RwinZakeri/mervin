@@ -1,4 +1,6 @@
 import localFont from "next/font/local"
+import { SiteFooter } from "@/src/share/ui/site-footer/SiteFooter"
+import { SiteLayout } from "@/src/share/ui/site-header/SiteLayout"
 import "./globals.css"
 
 const vazirmatn = localFont({
@@ -15,7 +17,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fa" dir="rtl">
-      <body className={vazirmatn.className}>{children}</body>
+      <body className={vazirmatn.className}>
+        <SiteLayout footer={<SiteFooter />}>{children}</SiteLayout>
+      </body>
     </html>
   )
 }

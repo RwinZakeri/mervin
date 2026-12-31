@@ -23,6 +23,7 @@ import {
   portfolioImage,
   type PortfolioProject,
 } from "./portfolio"
+import effects from "@/src/share/ui/custom/effects.module.css"
 import styles from "./hero.module.css"
 
 type DialogProps = {
@@ -200,7 +201,10 @@ export function HeroDialog({
           </p>
         )}
         {(panel === "about" || panel === "services") && (
-          <a className={styles.primary} href={`tel:${phone}`}>
+          <a
+            className={`${styles.primary} ${effects.noise}`}
+            href={`tel:${phone}`}
+          >
             شروع یک پروژه
           </a>
         )}

@@ -2,16 +2,15 @@
 export const phone = "09000000000"
 
 export const projects = {
-  banking: "سامانه بانکداری ابری",
-  alpine: "راهنمای کوهنوردی در آلپ",
-  studio: "استودیوی تدوین ویدئو",
-  workflow: "سامانه خودکارسازی فرایندها",
-  ai: "زیرساخت هوش مصنوعی",
-  trips: "برنامه‌ریز سفر",
-  notes: "دستیار ثبت جلسات",
-  audio: "فروشگاه هدفون",
-  metrics: "داشبورد تحلیل داده‌ها",
-  forma: "وب‌سایت استودیوی معماری",
+  banking: "پلتفرم‌های اختصاصی",
+  crm: "پنل‌های مدیریتی و CRM",
+  audio: "فروشگاه‌های اینترنتی",
+  notes: "هوش مصنوعی",
+  mobile: "اپلیکیشن موبایل",
+  workflow: "اتوماسیون فرایندها",
+  studio: "نرم‌افزارهای SaaS",
+  forma: "وب‌سایت‌های شرکتی",
+  branding: "طراحی UI/UX و برندینگ",
 }
 
 export type Project = keyof typeof projects

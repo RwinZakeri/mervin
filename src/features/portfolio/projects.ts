@@ -28,7 +28,7 @@ type CatalogEntry =
       screenshot?: { name: string; height: number }
     }
 
-const categories = [
+const categories: { id: string; label: string; entries: CatalogEntry[] }[] = [
   {
     id: "architecture",
     label: "املاک، ساختمان و معماری",
@@ -264,7 +264,7 @@ const categories = [
     label: "کشاورزی و فناوری کشاورزی",
     entries: [{ url: "https://farmeto.isnode.ir", existing: "farmeto" }],
   },
-] satisfies { id: string; label: string; entries: CatalogEntry[] }[]
+]
 
 export const portfolioCategories = categories.map(({ id, label }) => ({
   id,
@@ -284,9 +284,8 @@ export const portfolioProjects: Project[] = [
       const { url } = entry
       const domain = new URL(url).hostname
       const details = { id: domain, category, domain, url }
-
       if ("existing" in entry) {
-        return { ...details, ...portfolioImage(entry.existing) }
+        return { ...portfolioImage(entry.existing), ...details }
       }
 
       const { title, screenshot } = entry

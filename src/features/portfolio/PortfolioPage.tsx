@@ -1,18 +1,15 @@
 "use client"
 
 import Image from "next/image"
-import Link from "next/link"
 import {
   ArrowDownLeft,
-  ArrowLeft,
   ArrowUpLeft,
   ChevronDown,
-  Moon,
   Search,
-  Sun,
   X,
 } from "lucide-react"
 import { useRef, useState } from "react"
+import { useSiteLayout } from "@/src/share/ui/site-header/SiteLayout"
 import {
   Dialog,
   DialogClose,
@@ -20,7 +17,6 @@ import {
   DialogDescription,
   DialogTitle,
 } from "@/src/share/ui/shadcn/dialog"
-import { phone } from "@/src/features/home/components/hero/content"
 import {
   featuredProject,
   portfolioCategories,
@@ -28,6 +24,7 @@ import {
   type Project,
   type Screenshot,
 } from "./projects"
+import { TextHover } from "@/src/share/ui/custom/TextHover"
 import styles from "./portfolio.module.css"
 
 const projectCount = new Intl.NumberFormat("fa-IR")
@@ -73,7 +70,11 @@ function ProjectCard({
         )}
         <div className={styles.cardText}>
           <div className={styles.cardTitle}>
-            <h2>{title}</h2>
+            {featured ? (
+              <TextHover as="h2">{title}</TextHover>
+            ) : (
+              <h2>{title}</h2>
+            )}
             <bdi dir="ltr">{domain}</bdi>
           </div>
           <div className={styles.cardActions}>
@@ -187,7 +188,7 @@ function ProjectPreview({
 }
 
 export function PortfolioPage() {
-  const [light, setLight] = useState(false)
+  const { light } = useSiteLayout()
   const [query, setQuery] = useState("")
   const [category, setCategory] = useState("")
   const [selected, setSelected] = useState<Project | null>(null)
@@ -215,41 +216,9 @@ export function PortfolioPage() {
 
   return (
     <div className={styles.page} data-light={light}>
-      <header className={styles.header}>
-        <div className={styles.headerInner}>
-          <Link href="/" className={styles.brand} aria-label="مروین" dir="ltr">
-            <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true">
-              <path
-                d="M2 20V4l10 7 10-7v16h-3V10l-7 5-7-5v10ZM7 20v-6l5 3.6 5-3.6v6"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinejoin="round"
-              />
-            </svg>
-            MERVIN
-          </Link>
-          <Link href="/" className={styles.homeLink}>
-            <ArrowLeft aria-hidden="true" size={16} />
-            صفحهٔ اصلی
-          </Link>
-          <button
-            type="button"
-            className={styles.iconButton}
-            aria-label={light ? "حالت تیره" : "حالت روشن"}
-            onClick={() => setLight(!light)}
-          >
-            {light ? (
-              <Moon aria-hidden="true" size={19} />
-            ) : (
-              <Sun aria-hidden="true" size={19} />
-            )}
-          </button>
-        </div>
-      </header>
       <main className={styles.shell}>
         <div className={styles.intro}>
-          <h1>نمونه‌کارها</h1>
+          <TextHover as="h1">نمونه‌کارها</TextHover>
           <p>منتخبی از پروژه‌های طراحی و توسعهٔ مروین.</p>
         </div>
 
@@ -302,14 +271,6 @@ export function PortfolioPage() {
             ))}
           </ul>
         )}
-
-        <footer className={styles.inquiry}>
-          <p>برای پروژهٔ خود با مروین گفت‌وگو کنید.</p>
-          <a href={`tel:${phone}`}>
-            شروع یک پروژه
-            <ArrowLeft aria-hidden="true" size={18} />
-          </a>
-        </footer>
       </main>
       {selected?.image && (
         <ProjectPreview

@@ -1,0 +1,74 @@
+/* Keep the selectable Persian text and its theme color outside the pointer. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  @supports (background-clip: text) and (-webkit-text-fill-color: transparent) {
+    .hover {
+      --core: #64dcff;
+      --rim: #5086ff;
+    }
+    :global([data-light="true"]) .hover {
+      --core: #0054c7;
+      --rim: #603edd;
+    }
+    .hover:hover[data-ink],
+    .hover:hover [data-ink] {
+      background-image: radial-gradient(
+        circle 1.8em at var(--spot, -4em -4em),
+        var(--core) 4%,
+        var(--rim) 42%,
+        currentColor 97%
+      );
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+}
+
+/* The existing anchor owns the focus ring, label, and click target. */
+.noise {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.noise::before,
+.noise::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.noise::before {
+  inset: -40% -120%;
+  background:
+    radial-gradient(ellipse 16% 65% at 29% 38%, #319aff, transparent),
+    radial-gradient(ellipse 17% 56% at 55% 14%, #348eff, transparent),
+    radial-gradient(ellipse 21% 62% at 71% 70%, #4732da, transparent),
+    linear-gradient(155deg, #2342c1, #1859dd 46%, #1b3eb5);
+}
+.noise::after {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  opacity: 0.7;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .noise::before {
+    animation: flow 3s ease-in-out;
+  }
+  .noise:is(:focus-visible, :hover)::before {
+    animation: flow 3s ease-in-out infinite;
+  }
+}
+@keyframes flow {
+  30% {
+    transform: translate(20%, 9%);
+  }
+  72% {
+    transform: translate(-16%, -8%);
+  }
+}
+@media (forced-colors: active) {
+  .noise::before,
+  .noise::after {
+    display: none;
+  }
+}

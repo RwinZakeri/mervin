@@ -7,14 +7,8 @@ import { gsap } from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { projects, type Project } from "../hero/content"
 import { PreviewContext } from "../hero/PreviewContext"
+import { TextHover } from "@/src/share/ui/custom/TextHover"
 import styles from "./gallery.module.css"
-
-const highlights: Partial<Record<Project, string>> = {
-  forma:
-    "تصویر بزرگ هر بنا، بافت مصالح و نسبت نور و سایه را پیش از خواندن مشخصات پروژه نشان می‌دهد.",
-  alpine:
-    "نمای کوهستان در کنار راهنمای مسیرها به کوهنوردان کمک می‌کند پیش از سفر، مقصدشان را انتخاب کنند.",
-}
 
 function ProjectCard({ id }: { id: Project }) {
   const preview = useContext(PreviewContext)
@@ -29,12 +23,7 @@ function ProjectCard({ id }: { id: Project }) {
         aria-haspopup="dialog"
         onClick={() => preview(id)}
       >
-        {highlights[id] && (
-          <span className={styles.featureText}>
-            <strong>{title}</strong>
-            {highlights[id]}
-          </span>
-        )}
+        <span className={styles.category}>{title}</span>
         <span className={styles.screen}>
           <Image
             unoptimized
@@ -42,7 +31,7 @@ function ProjectCard({ id }: { id: Project }) {
             src={`/images/hero/${id}.webp`}
             width={720}
             height={540}
-            alt={title}
+            alt=""
           />
         </span>
         <span className="sr-only">طرح مفهومی</span>
@@ -89,29 +78,31 @@ export function Gallery() {
       <div className={styles.container}>
         <div className={styles.grid} dir="ltr">
           <div className={styles.intro} dir="rtl">
-            <h2 id="gallery-heading">
-              نگاهی نزدیک‌تر به <span>محصولات دیجیتال</span>
-            </h2>
+            <TextHover as="h2" group id="gallery-heading">
+              <span data-ink="">از ایده تا</span>{" "}
+              <span data-ink="">محصول دیجیتال</span>
+            </TextHover>
             <p>
-              طرح‌های مفهومی مروین برای بانکداری، برنامه‌ریزی سفر و خرید آنلاین
-              را ببینید. برای بررسی جزئیات رابط کاربری، هر طرح را باز کنید.
+              راهکارهای نرم‌افزاری مروین برای نیازهای متنوع کسب‌وکارها؛ از طراحی
+              وب‌سایت تا توسعه پلتفرم‌های اختصاصی و سامانه‌های هوشمند. هر کارت
+              یک طرح مفهومی از این توانمندی‌ها را نشان می‌دهد.
             </p>
           </div>
           <ProjectCard id="banking" />
           <div className={styles.inner}>
             <ProjectCard id="workflow" />
             <ProjectCard id="audio" />
-            <ProjectCard id="trips" />
+            <ProjectCard id="notes" />
           </div>
           <div className={styles.outer}>
             <ProjectCard id="forma" />
-            <ProjectCard id="studio" />
+            <ProjectCard id="branding" />
           </div>
           <div className={styles.lower}>
-            <ProjectCard id="metrics" />
-            <ProjectCard id="notes" />
+            <ProjectCard id="crm" />
+            <ProjectCard id="studio" />
           </div>
-          <ProjectCard id="alpine" />
+          <ProjectCard id="mobile" />
         </div>
       </div>
     </section>
