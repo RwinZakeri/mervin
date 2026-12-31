@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="720" height="900" rx="0" fill="#f1f1ef"/>
+<text x="32" y="86" font-size="40" fill="#101115" font-weight="700" text-anchor="start" letter-spacing="-1.25">Find your next trail</text>
+<rect x="545" y="54" width="146" height="40" rx="9" fill="#101115"/>
+<text x="618" y="79" font-size="15" fill="#fff" font-weight="600" text-anchor="middle" letter-spacing="0">All routes  ↗</text>
+<rect x="32" y="128" width="656" height="316" rx="15" fill="#e0e6da"/>
+<path d="M33 150 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 161 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 172 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 183 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 194 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 205 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 216 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 227 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 238 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 249 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 260 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 271 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 282 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 293 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 304 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 315 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 326 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 337 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 348 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 359 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 370 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 381 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 392 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M33 403 q110 -45 225 0 t220 0 t210 0" stroke="#bbc9b2" stroke-width="1" fill="none"/>
+<path d="M32 374 Q135 352 203 389 T400 356 T688 341" stroke="#abcee2" stroke-width="26" fill="none"/>
+<path d="M93 345 L151 269 L248 294 L278 233 L348 200 L396 252 L490 192 L540 249 L618 207" stroke="#222" stroke-width="4" fill="none"/>
+<circle cx="93" cy="345" r="9" fill="#101115"/>
+<circle cx="618" cy="207" r="9" fill="#101115"/>
+<text x="69" y="379" font-size="16" fill="#121317" font-weight="400" text-anchor="start" letter-spacing="0">Start</text>
+<text x="590" y="184" font-size="16" fill="#101115" font-weight="600" text-anchor="start" letter-spacing="0">Hut</text>
+<text x="34" y="522" font-size="21" fill="#101115" font-weight="600" text-anchor="start" letter-spacing="0">Aletsch panorama</text>
+<text x="382" y="521" font-size="17" fill="#747880" font-weight="400" text-anchor="start" letter-spacing="0">12 km     •     4h</text>
+<text x="662" y="521" font-size="24" fill="#121317" font-weight="400" text-anchor="start" letter-spacing="0">↗</text>
+<path d="M32 548 h656" stroke="#c9c9c9" stroke-width="1" fill="none"/>
+<text x="34" y="607" font-size="21" fill="#101115" font-weight="600" text-anchor="start" letter-spacing="0">Zermatt lakes</text>
+<text x="382" y="606" font-size="17" fill="#747880" font-weight="400" text-anchor="start" letter-spacing="0">8 km       •     3h</text>
+<text x="662" y="606" font-size="24" fill="#121317" font-weight="400" text-anchor="start" letter-spacing="0">↗</text>
+<path d="M32 633 h656" stroke="#c9c9c9" stroke-width="1" fill="none"/>
+<text x="34" y="692" font-size="21" fill="#101115" font-weight="600" text-anchor="start" letter-spacing="0">The Bernese ridge</text>
+<text x="382" y="691" font-size="17" fill="#747880" font-weight="400" text-anchor="start" letter-spacing="0">19 km     •     7h</text>
+<text x="662" y="691" font-size="24" fill="#121317" font-weight="400" text-anchor="start" letter-spacing="0">↗</text>
+<path d="M32 718 h656" stroke="#c9c9c9" stroke-width="1" fill="none"/>
+<rect x="0" y="818" width="720" height="82" rx="0" fill="#223525"/>
+<text x="36" y="868" font-size="21" fill="#fff" font-weight="700" text-anchor="start" letter-spacing="0">Alpine Guide</text>
+<text x="682" y="866" font-size="14" fill="#fff" font-weight="500" text-anchor="end" letter-spacing="0">About　　　 Support　　　 Privacy　　 ↑</text>
+</svg>

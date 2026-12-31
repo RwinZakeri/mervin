@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="720" height="900" rx="0" fill="#fff"/>
+<defs>
+<linearGradient id="g" x2="1" y2="1">
+<stop stop-color="#edf6ff"/>
+<stop offset="1" stop-color="#b9dcff"/>
+</linearGradient>
+</defs>
+<text x="28" y="87" font-size="36" fill="#101115" font-weight="500" text-anchor="start" letter-spacing="-1.25">A weekend in Lisbon</text>
+<rect x="548" y="53" width="146" height="40" rx="9" fill="#165ef5"/>
+<text x="621" y="78" font-size="15" fill="#fff" font-weight="600" text-anchor="middle" letter-spacing="0">Save itinerary</text>
+<rect x="30" y="134" width="660" height="411" rx="16" fill="url(#g)"/>
+<path d="M30 205 L239 292 L388 243 L575 357 L690 399 V150 Q690 134 674 134 H46 Q30 134 30 150Z" stroke="none" stroke-width="0" fill="#f2f2ec"/>
+<path d="M30 465 L286 370 L425 435 L570 398 L690 458 V530 Q690 545 674 545 H46 Q30 545 30 530Z" stroke="none" stroke-width="0" fill="#e1ecd9"/>
+<path d="M97 206 Q170 147 264 219 T450 226 T593 319" stroke="#165ef5" stroke-width="3" fill="none"/>
+<circle cx="97" cy="206" r="17" fill="#165ef5"/>
+<text x="97" y="212" font-size="16" fill="#fff" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<circle cx="264" cy="219" r="17" fill="#165ef5"/>
+<text x="264" y="225" font-size="16" fill="#fff" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<circle cx="593" cy="319" r="17" fill="#165ef5"/>
+<text x="593" y="325" font-size="16" fill="#fff" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="278" y="485" font-size="17" fill="#417bb3" font-weight="500" text-anchor="start" letter-spacing="0">Tagus River</text>
+<text x="35" y="614" font-size="17" fill="#165ef5" font-weight="500" text-anchor="start" letter-spacing="0">09:00</text>
+<text x="151" y="614" font-size="21" fill="#101115" font-weight="500" text-anchor="start" letter-spacing="0">Walk along the waterfront</text>
+<path d="M35 636 H680" stroke="#eee" stroke-width="1" fill="none"/>
+<text x="35" y="684" font-size="17" fill="#165ef5" font-weight="500" text-anchor="start" letter-spacing="0">12:00</text>
+<text x="151" y="684" font-size="21" fill="#101115" font-weight="500" text-anchor="start" letter-spacing="0">Lunch in Baixa</text>
+<path d="M35 706 H680" stroke="#eee" stroke-width="1" fill="none"/>
+<text x="35" y="754" font-size="17" fill="#165ef5" font-weight="500" text-anchor="start" letter-spacing="0">17:30</text>
+<text x="151" y="754" font-size="21" fill="#101115" font-weight="500" text-anchor="start" letter-spacing="0">Sunset over Alfama</text>
+<path d="M35 776 H680" stroke="#eee" stroke-width="1" fill="none"/>
+<rect x="0" y="818" width="720" height="82" rx="0" fill="#eff6ff"/>
+<text x="36" y="868" font-size="21" fill="#101115" font-weight="700" text-anchor="start" letter-spacing="0">Trips</text>
+<text x="682" y="866" font-size="14" fill="#101115" font-weight="500" text-anchor="end" letter-spacing="0">About　　　 Support　　　 Privacy　　 ↑</text>
+</svg>

@@ -1,0 +1,7 @@
+.next
+pnpm-lock.yaml
+.agents
+.claude
+src/share/ui/aceternity
+src/share/ui/shadcn
+next-env.d.ts

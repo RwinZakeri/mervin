@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="720" height="900" rx="0" fill="#f5f2ea"/>
+<text x="28" y="80" font-size="40" fill="#101115" font-weight="400" text-anchor="start" letter-spacing="-1.25">Courtyard House</text>
+<text x="688" y="76" font-size="16" fill="#101115" font-weight="400" text-anchor="end" letter-spacing="0">RESIDENTIAL    /    01</text>
+<path d="M28 106 H692" stroke="#101115" stroke-width="1" fill="none"/>
+<text x="30" y="146" font-size="16" fill="#121317" font-weight="400" text-anchor="start" letter-spacing="0">Ground floor plan</text>
+<text x="687" y="146" font-size="16" fill="#101115" font-weight="400" text-anchor="end" letter-spacing="0">1 : 100</text>
+<rect x="62" y="210" width="598" height="349" rx="0" fill="#e8e3d7"/>
+<rect x="241" y="242" width="239" height="181" rx="0" fill="#f5f2ea"/>
+<rect x="73" y="477" width="414" height="72" rx="0" fill="#c3d4d7"/>
+<path d="M73 460V220H646V549H520V460H360 M310 460H74 M220 221V330 M220 368V459 M500 220V298 M500 348V459 M503 378H563 M612 378H646 M78 382H153 M197 382H219" stroke="#101115" stroke-width="4" fill="none"/>
+<path d="M82 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M92 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M102 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M112 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M122 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M132 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M142 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M152 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M162 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M172 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M182 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<path d="M192 395v55" stroke="#908e86" stroke-width="1" fill="none"/>
+<circle cx="293" cy="347" r="34" fill="#c5cab1"/>
+<circle cx="293" cy="347" r="3" fill="#787e68"/>
+<circle cx="356" cy="288" r="34" fill="#c5cab1"/>
+<circle cx="356" cy="288" r="3" fill="#787e68"/>
+<circle cx="394" cy="385" r="34" fill="#c5cab1"/>
+<circle cx="394" cy="385" r="3" fill="#787e68"/>
+<circle cx="430" cy="338" r="34" fill="#c5cab1"/>
+<circle cx="430" cy="338" r="3" fill="#787e68"/>
+<path d="M28 634H692" stroke="#101115" stroke-width="1" fill="none"/>
+<text x="28" y="700" font-size="46" fill="#101115" font-weight="400" text-anchor="start" letter-spacing="-1.25">More projects</text>
+<text x="683" y="700" font-size="43" fill="#101115" font-weight="400" text-anchor="end" letter-spacing="-1.25">↗</text>
+<path d="M28 741H692" stroke="#101115" stroke-width="1" fill="none"/>
+<rect x="0" y="818" width="720" height="82" rx="0" fill="#2d3027"/>
+<text x="36" y="868" font-size="21" fill="#fff" font-weight="700" text-anchor="start" letter-spacing="0">FORMA</text>
+<text x="682" y="866" font-size="14" fill="#fff" font-weight="500" text-anchor="end" letter-spacing="0">About　　　 Support　　　 Privacy　　 ↑</text>
+</svg>

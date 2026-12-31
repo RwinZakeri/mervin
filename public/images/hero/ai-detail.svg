@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="720" height="900" rx="0" fill="#000"/>
+<defs>
+<linearGradient id="g" x2="1" y2="1">
+<stop stop-color="#071534"/>
+<stop offset="1" stop-color="#0047ee"/>
+</linearGradient>
+</defs>
+<text x="30" y="94" font-size="44" fill="#fff" font-weight="400" text-anchor="start" letter-spacing="-1.25">From model to endpoint</text>
+<text x="32" y="138" font-size="18" fill="#adb0b5" font-weight="400" text-anchor="start" letter-spacing="0">Train, test and serve from the same workspace.</text>
+<rect x="30" y="190" width="660" height="332" rx="14" fill="#111216"/>
+<circle cx="56" cy="218" r="5" fill="#fb7268"/>
+<circle cx="76" cy="218" r="5" fill="#ebbe47"/>
+<circle cx="96" cy="218" r="5" fill="#5acc77"/>
+<g style="font-family:monospace">
+<text x="56" y="266" font-size="17" fill="#86afff" font-weight="400" text-anchor="start" letter-spacing="0">$ platform deploy vision --gpu auto</text>
+<text x="56" y="301" font-size="17" fill="#ddd" font-weight="400" text-anchor="start" letter-spacing="0">Preparing model files ...</text>
+<text x="56" y="336" font-size="17" fill="#ddd" font-weight="400" text-anchor="start" letter-spacing="0">Building image ...</text>
+<text x="56" y="371" font-size="17" fill="#ddd" font-weight="400" text-anchor="start" letter-spacing="0">Starting inference worker ...</text>
+<text x="56" y="406" font-size="17" fill="#88ffcc" font-weight="400" text-anchor="start" letter-spacing="0">✓  Endpoint ready</text>
+<text x="56" y="441" font-size="17" fill="#ddd" font-weight="400" text-anchor="start" letter-spacing="0">POST  /v1/vision/predict</text>
+<text x="56" y="476" font-size="17" fill="#88ffcc" font-weight="400" text-anchor="start" letter-spacing="0">200 OK</text>
+</g>
+<rect x="0" y="576" width="720" height="242" rx="0" fill="url(#g)"/>
+<path d="M300 818 Q580 805 720 585" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q588 796 720 593" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q596 787 720 601" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q604 778 720 609" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q612 769 720 617" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q620 760 720 625" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q628 751 720 633" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q636 742 720 641" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q644 733 720 649" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q652 724 720 657" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q660 715 720 665" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q668 706 720 673" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q676 697 720 681" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q684 688 720 689" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q692 679 720 697" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q700 670 720 705" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q708 661 720 713" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q716 652 720 721" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q724 643 720 729" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q732 634 720 737" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q740 625 720 745" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q748 616 720 753" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q756 607 720 761" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q764 598 720 769" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q772 589 720 777" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q780 580 720 785" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q788 571 720 793" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<path d="M300 818 Q796 562 720 801" stroke="#ffffff66" stroke-width="1" fill="none"/>
+<text x="36" y="672" font-size="38" fill="#fff" font-weight="400" text-anchor="start" letter-spacing="-1.25">Run your first model.</text>
+<rect x="36" y="714" width="146" height="40" rx="9" fill="#fff"/>
+<text x="109" y="739" font-size="15" fill="#101115" font-weight="600" text-anchor="middle" letter-spacing="0">Get started  →</text>
+<rect x="0" y="818" width="720" height="82" rx="0" fill="#000"/>
+<text x="36" y="868" font-size="21" fill="#fff" font-weight="700" text-anchor="start" letter-spacing="0">AI Cloud</text>
+<text x="682" y="866" font-size="14" fill="#fff" font-weight="500" text-anchor="end" letter-spacing="0">About　　　 Support　　　 Privacy　　 ↑</text>
+</svg>
