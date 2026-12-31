@@ -228,6 +228,72 @@
   font-weight: 900;
   margin: 0.58em 0.16em 0.44em 0;
 }
+.headlineText {
+  position: relative;
+  display: inline-block;
+}
+.headlineSelection {
+  --selection-blue: #6395ff;
+  position: absolute;
+  inset: -6px -10px;
+  pointer-events: none;
+  opacity: var(--selection-opacity, 0);
+  animation: headline-selection 850ms ease 675ms;
+}
+.hero[data-light="true"] .headlineSelection {
+  --selection-blue: #245ad6;
+}
+.headlineFrame {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--selection-blue);
+}
+.headlineFrame::after {
+  position: absolute;
+  inset: -3px;
+  content: "";
+  background:
+    linear-gradient(var(--selection-blue) 0 0) top left,
+    linear-gradient(var(--selection-blue) 0 0) top right,
+    linear-gradient(var(--selection-blue) 0 0) bottom left,
+    linear-gradient(var(--selection-blue) 0 0) bottom right;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+@keyframes headline-selection {
+  22%,
+  66% {
+    opacity: 1;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .headlineText[data-entry-edge] .headlineSelection {
+    --selection-opacity: 1;
+  }
+  .headlineText[data-entry-edge] .headlineFrame {
+    animation: headline-frame-entry 320ms cubic-bezier(0.2, 0.7, 0.25, 1);
+  }
+  .headlineText[data-entry-edge="top"] {
+    --frame-entry: inset(-3px -3px 100%);
+  }
+  .headlineText[data-entry-edge="right"] {
+    --frame-entry: inset(-3px -3px -3px 100%);
+  }
+  .headlineText[data-entry-edge="bottom"] {
+    --frame-entry: inset(100% -3px -3px);
+  }
+  .headlineText[data-entry-edge="left"] {
+    --frame-entry: inset(-3px 100% -3px -3px);
+  }
+}
+@keyframes headline-frame-entry {
+  from {
+    clip-path: var(--frame-entry);
+  }
+  to {
+    clip-path: inset(-3px);
+  }
+}
 .word {
   display: inline-block;
   animation: reveal 0.58s cubic-bezier(0.2, 0.7, 0.25, 1) backwards;
@@ -604,7 +670,9 @@
   .camera:not([data-started]) .track:first-child .project:first-child {
     --focus: 1;
   }
-  .word {
+  .word,
+  .headlineSelection,
+  .headlineText[data-entry-edge] .headlineFrame {
     animation: none;
   }
 }

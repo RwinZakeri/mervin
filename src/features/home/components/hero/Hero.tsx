@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { useRef, useState, type ReactNode } from "react"
+import { useRef, useState, type PointerEvent, type ReactNode } from "react"
 import {
   ArrowRight,
   CodeXml,
@@ -22,22 +22,50 @@ import { PreviewContext } from "./PreviewContext"
 import styles from "./hero.module.css"
 
 const headline = ["طراحی", "وب‌سایت"]
+const entryEdges = ["top", "right", "bottom", "left"] as const
 
 function Introduction() {
+  const [entryEdge, setEntryEdge] = useState<(typeof entryEdges)[number]>()
+
+  function highlightHeadline(event: PointerEvent<HTMLSpanElement>) {
+    if (event.pointerType !== "mouse") return
+
+    const { top, right, bottom, left } =
+      event.currentTarget.getBoundingClientRect()
+    const { clientX, clientY } = event
+    const distances = [
+      clientY - top,
+      right - clientX,
+      bottom - clientY,
+      clientX - left,
+    ]
+    setEntryEdge(entryEdges[distances.indexOf(Math.min(...distances))])
+  }
+
   return (
     <>
       <h1 className={styles.headline}>
-        {headline.map((word, i) => (
-          <span key={word}>
-            {i > 0 && " "}
-            <span
-              className={styles.word}
-              style={{ animationDelay: `${i * 95}ms` }}
-            >
-              {word}
+        <span
+          className={styles.headlineText}
+          data-entry-edge={entryEdge}
+          onPointerEnter={highlightHeadline}
+          onPointerLeave={() => setEntryEdge(undefined)}
+        >
+          {headline.map((word, i) => (
+            <span key={word}>
+              {i > 0 && " "}
+              <span
+                className={styles.word}
+                style={{ animationDelay: `${i * 95}ms` }}
+              >
+                {word}
+              </span>
             </span>
+          ))}
+          <span className={styles.headlineSelection} aria-hidden="true">
+            <span className={styles.headlineFrame} />
           </span>
-        ))}
+        </span>
       </h1>
       <p className={styles.description}>
         در <bdi className="font-semibold">MERVIN</bdi>، وب‌سایت کسب‌وکار شما را
@@ -69,11 +97,9 @@ export function Hero({ children }: { children: ReactNode }) {
 
   const links = (
     <>
-      {(["services", "portfolio", "about"] as const).map((item) => (
-        <button key={item} onClick={() => open(item)}>
-          {navigation[item]}
-        </button>
-      ))}
+      <button onClick={() => open("services")}>{navigation.services}</button>
+      <Link href="/portfolio">{navigation.portfolio}</Link>
+      <button onClick={() => open("about")}>{navigation.about}</button>
       <a href={`tel:${phone}`}>ارتباط با ما</a>
     </>
   )
@@ -163,11 +189,8 @@ export function Hero({ children }: { children: ReactNode }) {
             <Introduction />
             <div className={styles.actions}>
               {inquiry}
-              <Button
-                className={styles.secondary}
-                onClick={() => open("portfolio")}
-              >
-                مشاهده نمونه‌کارها
+              <Button asChild className={styles.secondary}>
+                <Link href="/portfolio">مشاهده نمونه‌کارها</Link>
               </Button>
             </div>
             <ul className={styles.capabilities}>
